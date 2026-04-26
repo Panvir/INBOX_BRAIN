@@ -42,28 +42,11 @@ cd ../frontend
 npm install
 ```
 
-2. Configure backend environment in `backend/.env`:
 
 ```env
-PORT=5050
-FRONTEND_URL=http://localhost:5173
 
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=
-DB_NAME=inbox_brain
 
-OPENAI_API_KEY=your_openai_api_key
-USE_MOCK_AI=true
-
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
-```
-
-Use `USE_MOCK_AI=true` for a free student/demo mode that does not call OpenAI. Change it to `false` when you have API billing enabled and want real AI responses.
-
-3. Start MySQL locally.
+2. Start MySQL locally.
 
 The backend creates the `inbox_brain` database and `messages` table automatically:
 
@@ -78,7 +61,7 @@ CREATE TABLE messages (
 );
 ```
 
-4. Run the app:
+3. Run the app:
 
 ```bash
 cd backend
